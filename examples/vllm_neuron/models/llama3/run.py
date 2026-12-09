@@ -1,4 +1,8 @@
 # SPDX-License-Identifier: Apache-2.0
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import argparse
 
 from vllm import LLM, SamplingParams
